@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pitchuloko — O Drink Que Enlouquece</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Exo+2:wght@400;600;800;900&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo" onclick="showPage('home')">PITCHU<span>LOKO</span></div>
+  <ul class="nav-links">
+    <li><a href="#" class="active" onclick="showPage('home', this)">Início</a></li>
+    <li><a href="#" onclick="showPage('produto', this)">O Drink</a></li>
+    <li><a href="#" onclick="showPage('sobre', this)">Nossa História</a></li>
+    <li><a href="#" onclick="showPage('onde', this)">Onde Encontrar</a></li>
+    <li><a href="#" onclick="showPage('contato', this)">Contato</a></li>
+  </ul>
+</nav>
+
+<!-- ========== PÁGINA 1: HOME ========== -->
+<div id="home" class="page active">
+  <section class="hero-section">
+    <div class="hero-bg-pattern"></div>
+
+    <div class="hero-text">
+      <div class="hero-tag">⚡ Novidade Explosiva</div>
+      <h1 class="hero-title">
+        <span class="pitch">PITCHU</span>
+        <span class="koko">LOKO</span>
+      </h1>
+      <p class="hero-subtitle">
+        O refrigerante de guaraná que <strong>enlouquece de sabor</strong>.<br>
+        Vitaminas B1, B3, B6, C, Magnésio e Zinco em cada gole.
+        Energia. Sabor. Sem frescura.
+      </p>
+      <div class="hero-ctas">
+        <button class="btn-primary" onclick="showPage('produto', null)">Conhecer o Drink</button>
+        <button class="btn-secondary" onclick="showPage('onde', null)">Onde Comprar</button>
+      </div>
+      <div class="hero-badges">
+        <div class="hero-badge">
+          <span class="num">250ml</span>
+          <span class="label">Tamanho</span>
+        </div>
+        <div class="hero-badge">
+          <span class="num">6+</span>
+          <span class="label">Vitaminas</span>
+        </div>
+        <div class="hero-badge">
+          <span class="num">5</span>
+          <span class="label">Sabores</span>
+        </div>
+        <div class="hero-badge">
+          <span class="num">100%</span>
+          <span class="label">Brasuca</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="bottle-container">
+        <div class="bottle-glow"></div>
+        <img
+          src="img/pitchuloko.png"
+          alt="Pitchuloko"
+          class="bottle-img"
+          style="width: 720px;"
+        />
+      </div>
+    </div>
+  </section>
+
+  <section class="features-section">
+    <div class="section-header">
+      <div class="section-tag">Por que o Pitchuloko?</div>
+      <h2 class="section-title">DIFERENTE DE TUDO<br>QUE VOCÊ JÁ TOMOU</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <span class="feature-icon">⚡</span>
+        <h3>Vitaminas de Verdade</h3>
+        <p>Carregado com B1, B3, B6, Vitamina C, Magnésio e Zinco para turbinar seu dia sem frescura.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🍋</span>
+        <h3>Sabor Guaraná</h3>
+        <p>Aquele gosto inconfundível de guaraná brasileiro, reformulado para enlouquecer seu paladar.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🏆</span>
+        <h3>Marca Pitchula</h3>
+        <p>A tradição da Pitchula que você conhece, agora em versão mais intensa e ainda mais viciante.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">💰</span>
+        <h3>Preço Que Cabe</h3>
+        <p>Sem cobrar fortuna. Pitchuloko é para todo mundo: da esquina ao rolê mais animado.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🇧🇷</span>
+        <h3>100% Brasileiro</h3>
+        <p>Feito no Brasil, para o povo brasileiro. Do Norte ao Sul, Pitchuloko tá em todo lugar.</p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🎉</span>
+        <h3>Pra Qualquer Hora</h3>
+        <p>No almoço, na praia, no trabalho, no rolê com os amigos. Pitchuloko não tem hora errada.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">PITCHULOKO</div>
+    <div class="footer-text">© 2025 Pitchuloko. Todos os direitos reservados.</div>
+    <div class="footer-warn">
+      Sávio Fagundes Marques - 02410041109
+      <div class="footer-warn">Lucas Santos de Souza - 02410040975</div>
+      <div class="footer-warn">Samuel Souza Silva - 02410041323</div>
+      <div class="footer-warn">Joao Vitor Souza Cabral - 02410041024</div>
+    </div>
+  </footer>
+</div>
+
+<!-- ========== PÁGINA 2: PRODUTO ========== -->
+<div id="produto" class="page">
+  <div class="produto-hero">
+    <div class="produto-visual">
+      <div class="produto-bottle-wrap">
+        <img src="img/pitchuloko.png" alt="Pitchuloko Guaraná" style="width: 700px;"/>
+        <div class="produto-labels">
+
+        </div>
+      </div>
+    </div>
+
+    <div class="produto-info">
+      <p class="section-tag">Conheça o Drink</p>
+      <h1 class="produto-nome">PITCHU<span>LOKO</span><br>GUARANÁ</h1>
+      <p class="produto-tagline">Vitaminado. Gaseificado. Enlouquecedor.</p>
+      <p class="produto-desc">
+        O Pitchuloko é a versão mais intensa do clássico guaraná Pitchula. Com uma fórmula turbinada de vitaminas e minerais, ele combina o sabor marcante do guaraná brasileiro com nutrientes que seu corpo precisa. Cada gole é uma explosão de sabor e energia.
+      </p>
+
+      <div class="vitaminas-grid">
+        <div class="vitamina-item">
+          <div class="vit-code">B1</div>
+          <div class="vit-name">Tiamina</div>
+        </div>
+        <div class="vitamina-item">
+          <div class="vit-code">B3</div>
+          <div class="vit-name">Niacina</div>
+        </div>
+        <div class="vitamina-item">
+          <div class="vit-code">B6</div>
+          <div class="vit-name">Piridoxina</div>
+        </div>
+        <div class="vitamina-item">
+          <div class="vit-code">C</div>
+          <div class="vit-name">Ác. Ascórbico</div>
+        </div>
+        <div class="vitamina-item">
+          <div class="vit-code">MG</div>
+          <div class="vit-name">Magnésio</div>
+        </div>
+        <div class="vitamina-item">
+          <div class="vit-code">ZN</div>
+          <div class="vit-name">Zinco</div>
+        </div>
+      </div>
+
+      <div class="sabores-list">
+        <h3>Sabores Disponíveis</h3>
+        <div class="sabores-tags">
+          <span class="sabor-tag guarana">🟡 Guaraná</span>
+          <span class="sabor-tag maracuja">🟠 Maracujá</span>
+          <span class="sabor-tag morango">🔴 Morango</span>
+          <span class="sabor-tag limao">🟢 Limão</span>
+          <span class="sabor-tag melancia">🍉 Melancia</span>
+        </div>
+      </div>
+
+      <div class="tabela-nutri">
+        <h3>Informações Nutricionais (por 250ml)</h3>
+        <div class="nutri-row"><span>Valor Energético</span><span>110 kcal</span></div>
+        <div class="nutri-row"><span>Carboidratos</span><span>27g</span></div>
+        <div class="nutri-row"><span>Açúcares</span><span>26g</span></div>
+        <div class="nutri-row"><span>Proteínas</span><span>0g</span></div>
+        <div class="nutri-row"><span>Gorduras Totais</span><span>0g</span></div>
+        <div class="nutri-row"><span>Sódio</span><span>40mg</span></div>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <div class="footer-logo">PITCHULOKO</div>
+    <div class="footer-text">© 2025 Pitchuloko. Todos os direitos reservados.</div>
+    <div class="footer-warn">Contém cafeína. Não indicado para gestantes.</div>
+  </footer>
+</div>
+
+<!-- ========== PÁGINA 3: SOBRE ========== -->
+<div id="sobre" class="page">
+  <div class="sobre-hero">
+    <h1 class="sobre-headline">
+      A HISTÓRIA<br>
+      <span class="destaque">QUE DEU</span><br>
+      MUITO CERTO
+    </h1>
+    <div class="sobre-content">
+      <div class="sobre-text">
+        <p>A Pitchula nasceu com uma missão simples: levar <strong>sabor e energia</strong> para o povo brasileiro sem cobrar caro por isso. Com o guaraná como base, criamos um refrigerante que virou febre de Norte a Sul do Brasil.</p>
+        <p>O <strong>Pitchuloko</strong> chegou para levar tudo isso a um nível acima. Mais vitaminas, mais sabor, mais intensidade. É o mesmo espírito Pitchula, mas enlouquecido — porque às vezes você precisa de mais do que o normal.</p>
+        <p>Cada garrafa é fabricada com critérios rigorosos de qualidade, garantindo que cada gole seja exatamente o que você espera: <strong>uma explosão de sabor genuinamente brasileiro</strong>.</p>
+      </div>
+      <div class="sobre-timeline">
+        <div class="timeline-title">Nossa Trajetória</div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div>
+            <div class="timeline-year">Origem</div>
+            <div class="timeline-desc">Pitchula é lançada como refrigerante de guaraná vitaminado, conquistando o interior do Brasil com seu sabor único e preço acessível.</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div>
+            <div class="timeline-year">Expansão</div>
+            <div class="timeline-desc">A marca cresce para todos os estados brasileiros, tornando-se presença constante em bares, mercadinhos e eventos populares.</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div>
+            <div class="timeline-year">Inovação</div>
+            <div class="timeline-desc">Novos sabores são adicionados à linha, incluindo maracujá, limão, morango e melancia — todos com a fórmula vitaminada original.</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div>
+            <div class="timeline-year">Pitchuloko</div>
+            <div class="timeline-desc">Nasce o Pitchuloko: a versão turbo da Pitchula. Mais vitaminas, mais sabor, mais atitude. Para quem não tem tempo para o comum.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sobre-values">
+    <div class="section-header">
+      <div class="section-tag">Nossos Valores</div>
+      <h2 class="section-title">O QUE NOS MOVE</h2>
+    </div>
+    <div class="valores-grid">
+      <div class="valor-card">
+        <div class="valor-icon">🇧🇷</div>
+        <h3>Brasilidade</h3>
+        <p>Somos orgulhosamente brasileiros em cada aspecto do nosso produto.</p>
+      </div>
+      <div class="valor-card">
+        <div class="valor-icon">💪</div>
+        <h3>Qualidade</h3>
+        <p>Ingredientes selecionados e processo de produção rigoroso em cada lote.</p>
+      </div>
+      <div class="valor-card">
+        <div class="valor-icon">❤️</div>
+        <h3>Acessibilidade</h3>
+        <p>Preço justo para que todo brasileiro possa curtir Pitchuloko.</p>
+      </div>
+      <div class="valor-card">
+        <div class="valor-icon">🌱</div>
+        <h3>Sustentabilidade</h3>
+        <p>Embalagens recicláveis e compromisso com o meio ambiente nacional.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-logo">PITCHULOKO</div>
+    <div class="footer-text">© 2025 Pitchuloko. Todos os direitos reservados.</div>
+    <div class="footer-warn">Produto registrado na ANVISA.</div>
+  </footer>
+</div>
+
+<!-- ========== PÁGINA 4: ONDE ENCONTRAR ========== -->
+<div id="onde" class="page">
+  <div class="onde-header">
+    <div class="section-tag">Distribuição Nacional</div>
+    <h1 class="section-title">ONDE COMPRAR<br><span style="color:var(--amarelo)">SEU PITCHULOKO</span></h1>
+    <p style="color:rgba(255,255,255,0.5);margin-top:1rem;font-size:0.95rem;">
+      Do seu bairro à sua cidade favorita. Pitchuloko está em todo lugar.
+    </p>
+  </div>
+
+  <div class="onde-grid">
+    <div class="onde-card">
+      <div class="onde-card-icon">🏪</div>
+      <h3>Mercadinhos e Mercearias</h3>
+      <p>Pitchuloko está presente em milhares de mercadinhos de bairro em todo o Brasil. É só pedir na adega mais próxima.</p>
+      <span class="onde-badge">Mais de 50.000 pontos</span>
+    </div>
+    <div class="onde-card">
+      <div class="onde-card-icon">🛒</div>
+      <h3>Supermercados</h3>
+      <p>Encontre Pitchuloko nas gôndolas de supermercados e hipermercados nas principais redes do país.</p>
+      <span class="onde-badge">Redes Parceiras</span>
+    </div>
+    <div class="onde-card">
+      <div class="onde-card-icon">🍺</div>
+      <h3>Bares e Restaurantes</h3>
+      <p>No bar do seu bairro, no churrasco do amigo ou no restaurante favorito. Pitchuloko anima qualquer mesa.</p>
+      <span class="onde-badge">Em todo Brasil</span>
+    </div>
+    <div class="onde-card">
+      <div class="onde-card-icon">🎉</div>
+      <h3>Eventos e Festas</h3>
+      <p>Shows, festivais, churrascos, festas juninas. Pitchuloko é o drink oficial de quem curte festa de verdade.</p>
+      <span class="onde-badge">Parceiro Oficial</span>
+    </div>
+    <div class="onde-card">
+      <div class="onde-card-icon">⛽</div>
+      <h3>Postos e Conveniências</h3>
+      <p>Parou para abastecer? Aproveita e pega um Pitchuloko gelado. Estamos nas principais conveniências do país.</p>
+      <span class="onde-badge">24 horas</span>
+    </div>
+    <div class="onde-card">
+      <div class="onde-card-icon">📦</div>
+      <h3>Distribuidores</h3>
+      <p>Quer revender Pitchuloko? Fale com nossos distribuidores regionais e leve o produto para a sua cidade.</p>
+      <span class="onde-badge" onclick="showPage('contato',null)" style="cursor:pointer">Seja um revendedor</span>
+    </div>
+  </div>
+
+  <div class="estados-section">
+    <div class="estados-title">Presença em Todo o Brasil</div>
+    <div class="estados-grid">
+      <span class="estado-pill destaque">São Paulo</span>
+      <span class="estado-pill destaque">Rio de Janeiro</span>
+      <span class="estado-pill destaque">Minas Gerais</span>
+      <span class="estado-pill destaque">Bahia</span>
+      <span class="estado-pill destaque">Pernambuco</span>
+      <span class="estado-pill destaque">Ceará</span>
+      <span class="estado-pill">Goiás</span>
+      <span class="estado-pill">Paraná</span>
+      <span class="estado-pill">Rio Grande do Sul</span>
+      <span class="estado-pill">Santa Catarina</span>
+      <span class="estado-pill">Pará</span>
+      <span class="estado-pill">Amazonas</span>
+      <span class="estado-pill">Maranhão</span>
+      <span class="estado-pill">Piauí</span>
+      <span class="estado-pill">Paraíba</span>
+      <span class="estado-pill">Rio Grande do Norte</span>
+      <span class="estado-pill">Alagoas</span>
+      <span class="estado-pill">Sergipe</span>
+      <span class="estado-pill">Mato Grosso</span>
+      <span class="estado-pill">Tocantins</span>
+      <span class="estado-pill">+ todos os estados</span>
+    </div>
+  </div>
+
+  <div class="cta-distribui">
+    <h2>QUER DISTRIBUIR <span style="color:var(--amarelo)">PITCHULOKO</span>?</h2>
+    <p>Entre em contato e faça parte da família Pitchuloko. Temos as melhores condições para distribuidores e revendedores.</p>
+    <button class="btn-primary" onclick="showPage('contato', null)">Falar com a Equipe</button>
+  </div>
+
+  <footer>
+    <div class="footer-logo">PITCHULOKO</div>
+    <div class="footer-text">© 2025 Pitchuloko. Todos os direitos reservados.</div>
+    <div class="footer-warn">Distribuição Nacional.</div>
+  </footer>
+</div>
+
+<!-- ========== PÁGINA 5: CONTATO ========== -->
+<div id="contato" class="page">
+  <div class="contato-layout">
+    <div class="contato-info">
+      <p class="section-tag" style="margin-bottom:1rem;">Fale Conosco</p>
+      <h1>BORA <span>CONVERSAR?</span></h1>
+      <p>Seja para fazer um pedido, se tornar um distribuidor, dar uma sugestão ou simplesmente dizer que ama Pitchuloko — estamos aqui.</p>
+
+      <div class="contato-channels">
+        <a class="contato-channel" href="#">
+          <div class="channel-icon">📧</div>
+          <div>
+            <div class="channel-label">E-mail</div>
+            <div class="channel-value">contato@pitchuloko.com.br</div>
+          </div>
+        </a>
+        <a class="contato-channel" href="#">
+          <div class="channel-icon">📱</div>
+          <div>
+            <div class="channel-label">WhatsApp</div>
+            <div class="channel-value">(11) 99999-0000</div>
+          </div>
+        </a>
+        <a class="contato-channel" href="#">
+          <div class="channel-icon">📍</div>
+          <div>
+            <div class="channel-label">Sede</div>
+            <div class="channel-value">São Paulo – SP, Brasil</div>
+          </div>
+        </a>
+        <a class="contato-channel" href="#">
+          <div class="channel-icon">🕐</div>
+          <div>
+            <div class="channel-label">Horário de Atendimento</div>
+            <div class="channel-value">Seg–Sex, 08h às 18h</div>
+          </div>
+        </a>
+      </div>
+
+      <div class="social-row">
+        <a class="social-btn" href="#" title="Instagram">📸</a>
+        <a class="social-btn" href="#" title="TikTok">🎵</a>
+        <a class="social-btn" href="#" title="YouTube">▶️</a>
+        <a class="social-btn" href="#" title="Facebook">👍</a>
+      </div>
+    </div>
+
+    <div class="contato-form-area">
+      <h2>ENVIE SUA MENSAGEM</h2>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Nome</label>
+          <input type="text" id="nome" placeholder="Seu nome completo" />
+        </div>
+        <div class="form-group">
+          <label>Cidade / Estado</label>
+          <input type="text" id="cidade" placeholder="Ex: Recife – PE" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>E-mail</label>
+        <input type="email" id="email" placeholder="seu@email.com.br" />
+      </div>
+
+      <div class="form-group">
+        <label>WhatsApp</label>
+        <input type="tel" id="whats" placeholder="(00) 00000-0000" />
+      </div>
+
+      <div class="form-group">
+        <label>Assunto</label>
+        <select id="assunto">
+          <option value="">Selecione um assunto...</option>
+          <option>Quero ser distribuidor</option>
+          <option>Pedido em atacado</option>
+          <option>Parceria e eventos</option>
+          <option>Dúvida sobre o produto</option>
+          <option>Elogio / Reclamação</option>
+          <option>Outro assunto</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Mensagem</label>
+        <textarea id="mensagem" placeholder="Escreva sua mensagem aqui. Quanto mais detalhes, melhor!"></textarea>
+      </div>
+
+      <button class="form-submit" onclick="enviarForm()">ENVIAR MENSAGEM ⚡</button>
+
+      <div class="form-success" id="formSuccess">
+        <h3>⚡ Mensagem Enviada!</h3>
+        <p>Recebemos seu contato e retornaremos em até 24 horas úteis. Obrigado por fazer parte da família Pitchuloko!</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-logo">PITCHULOKO</div>
+    <div class="footer-text">© 2025 Pitchuloko. Todos os direitos reservados.</div>
+    <div class="footer-warn">Produto registrado na ANVISA. Beba com moderação.</div>
+  </footer>
+</div>
+
+<script>
+  function showPage(id, linkEl) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    document.querySelectorAll('.nav-links a').forEach(a => a.classList.remove('active'));
+    if (linkEl) linkEl.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function enviarForm() {
+    const nome = document.getElementById('nome').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const assunto = document.getElementById('assunto').value;
+
+    if (!nome || !email || !assunto) {
+      alert('Por favor, preencha pelo menos Nome, E-mail e Assunto.');
+      return;
+    }
+
+    document.getElementById('formSuccess').classList.add('show');
+    document.querySelector('.form-submit').disabled = true;
+    document.querySelector('.form-submit').textContent = 'ENVIADO! ✓';
+    document.querySelector('.form-submit').style.background = '#7CFC00';
+  }
+</script>
+</body>
+</html>
